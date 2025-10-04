@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning HTML</title>
+    <link rel="stylesheet" href="learning.css">
+    <style>
+        h2{
+            color: rgb(101, 196, 5);
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="color: blue;">Learning HTML and CSS</h1>
+
+    <p>
+        I am learning about HTML and CSS with CodingNinjas. This is my first project. The name of my project is <strong><em><u>Digital Business Card</u></em></strong>. I am going to create this project using HTML and basic CSS. This is going to be an exciting journey for me-creating a minor project to brush up my skills.
+        <br>
+        Today I have learnt about fundamentals of web development. Now I am learning about basics of HTML. My goal is to create a good website using my creativity. I look forward to learning new things excited to be here. Thank you, yeah.
+    </p>
+
+    <hr>
+
+    <h1 id="myFirstID" class="myFirstClass">Lists in HTML</h1>
+
+    <h2>Ordered List</h2>
+    <ol type="i">
+        <li>Apple</li>
+        <li>Orange</li>
+        <li>Banana</li>
+    </ol>
+
+    <h2>Unordered List</h2>
+    <ul type="square">
+        <li>Apple</li>
+        <li>Orange</li>
+        <li>Banana</li>
+    </ul>
+
+    <h2>Definition List</h2>
+    <dl>
+        <dt>Herbivore</dt>
+        <dd>Animals who eat plants.</dd>
+
+        <dt>Carnivore</dt>
+        <dd>Animals who eat the flesh of other animals.</dd>
+
+        <dt>Omnivore</dt>
+        <dd>Animals who eat the plants and the flesh of other animals.</dd>
+    </dl>
+
+    <hr>
+
+    <h1>Media Tags in HTML</h1>
+
+    <h2>Images</h2>
+    <img src="https://placehold.co/400x200/red/white?text=Hello There!&font=playfair display" alt="This is a placeholder image.">
+
+    <h2>Audio</h2>
+    <audio src="" controls></audio>
+
+    <h2>Video</h2>
+    <video src="" controls></video>
+
+    <h2>IFrames</h2>
+    <p>
+        Iframe stands for in-line frames. These are used to embed a different website into our own website.
+    </p>
+
+    <h3>YouTube Video Example</h3>
+    <iframe width="400" height="300" src="https://www.youtube.com/embed/Ld3QGReQo3E?si=TfvGMMKqG_LDiNaw" title="YouTube video player" allowfullscreen></iframe>
+
+    <h3>Google Maps Example</h3>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.8324590350558!2d77.6890592761362!3d12.982565514635628!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae117a71f97f21%3A0x2469a196a819894f!2sXMMR%2B2PH%20Google%20Ananta%2C%20Mahadevapura%2C%20Bengaluru%2C%20Karnataka%20560037!5e0!3m2!1sen!2sin!4v1757847455848!5m2!1sen!2sin" width="400" height="300" style="border:0;" allowfullscreen=""></iframe>
+
+    <hr>
+
+    <h1>Tables in HTML</h1>
+
+    <table border="1" cellspacing="0" cellpadding="10" width="70%" align="center">
+        <thead>
+            <tr>
+                <th rowspan="2">Roll No</th>
+                <th rowspan="2">Name</th>
+                <th rowspan="2">Gender</th>
+                <th colspan="2">Other Details</th>
+            </tr>
+            <tr>
+                <th>Height</th>
+                <th>Weight</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Akash</td>
+                <td>Male</td>
+                <td>5'10</td>
+                <td>70</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Bhanu</td>
+                <td>Male</td>
+                <td>5'8</td>
+                <td>65</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Charu</td>
+                <td>Female</td>
+                <td>5'5</td>
+                <td>60</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <h1>Forms in HTML</h1>
+
+    <form action="" method="">
+
+        <input type="text" placeholder="Enter your Name" name="name"> <br><br>
+
+        <input type="email" placeholder="Enter your Email ID" name="emailId"> <br><br>
+
+        <input type="password" placeholder="Enter your Password" name="password"> <br><br>
+
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female <br><br>
+
+        <input type="checkbox" name="hobby" value="swimming"> Swimming
+        <input type="checkbox" name="hobby" value="reading"> Reading
+        <input type="checkbox" name="hobby" value="cooking"> Cooking <br><br>
+
+        <select name="country">
+            <option value="India">India</option>
+            <option value="USA">USA</option>
+            <option value="Japan">Japan</option>
+        </select> <br><br>
+
+        <textarea placeholder="Please share your feedback!" name="feedback"></textarea> <br><br>
+
+        <input type="submit"> <input type="reset">
+
+    </form>
+
+
+    <br><br><br><br><br><br><br><br>
+    
+</body>
+</html>

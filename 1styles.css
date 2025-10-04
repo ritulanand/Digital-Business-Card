@@ -1,0 +1,80 @@
+/* Profile Image Section */
+body {
+    background-color: #ebeae7;
+}
+.card {
+    background-color: #f9f9f2;
+    color: #5c5c5c;
+    width: 30%;
+    margin: 50px auto;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+.profile-image-section{
+   width: 100%;
+}
+.profile-img{
+    border-radius: 10px 10px 0px 0px ;
+    width:100%;
+    height:100%;
+}
+.card-content{
+    padding: 10px;
+}
+
+/* Profile Summary Section */
+.card-content h2 {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    /* margin: 10px 0; */
+}
+.card-content p {
+    font-size: 14px;
+    color: #5c5c5c;
+    text-align: left;
+    margin-top: 0px;
+}
+.card-content h3 {
+    text-align: left;
+}
+.card-content h5 {
+    /* text-align: left; */
+    margin-top: 0px;
+}
+.role{
+    text-align: center !important;
+    color: #84725e !important;
+}
+
+/* Buttons */
+.buttons {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+.buttons a{
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    border-radius: 5px;
+    margin: 5px;
+}
+.buttons a.linkedin {
+    text-decoration: none;
+    background-color: #0073b1;
+    color: white;
+    padding: 5px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+.buttons a.email {
+    background-color: #5f5d5d;
+    padding: 5px 20px;
+}
+.buttons a.buy-me-a-coffee{
+    background-color:#E7D1BB;
+    color: #84725e;
+    padding: 5px 20px;
+    font-family: 'Cookie', cursive;
+}

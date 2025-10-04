@@ -1,0 +1,21 @@
+ul{
+    color: rgba(183, 60, 187, 0.841);
+}
+p{
+    color: beige;
+    background-color: rgb(198, 126, 126);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 2;
+    text-decoration: underline;
+    text-transform: capitalize;
+    border: 55px solid #cbe562;
+}
+#myFirstID{
+    color: #ff25c1;
+}
+.myFirstClass{
+    background-color: aqua;
+}
